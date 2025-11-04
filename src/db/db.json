@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "id": "b130197f-555c-41a7-9a6d-d081564a6fd8",
+    "name": "Tami Parker",
+    "phone": "816.537.8349 x08010",
+    "email": "Vicenta_Kreiger@hotmail.com",
+    "job": "Regional Quality Architect"
+  },
+  {
+    "id": "001accd3-e5d5-4bb1-808e-2333d172ffb7",
+    "name": "Denise Lueilwitz",
+    "phone": "591-482-6819 x551",
+    "email": "Jamaal_Dickinson@yahoo.com",
+    "job": "Dynamic Marketing Liaison"
+  },
+  {
+    "id": "55c1651f-1efb-42e5-9e28-a316ef8654a3",
+    "name": "Darryl Block",
+    "phone": "416-980-4374 x067",
+    "email": "Stephan_Braun@yahoo.com",
+    "job": "Chief Infrastructure Director"
+  },
+  {
+    "id": "850d62b5-17e3-4506-b7d3-f9f3b7565fb6",
+    "name": "Jason Tromp-Hills",
+    "phone": "1-373-505-2915 x636",
+    "email": "Kendall.Leannon-Monahan40@gmail.com",
+    "job": "Dynamic Paradigm Strategist"
+  }
+]
